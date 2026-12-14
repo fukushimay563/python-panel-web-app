@@ -1,4 +1,5 @@
 #https://panel.holoviz.org/getting_started/index.html
+#https://www.youtube.com/watch?v=PFFaqHiAQZE&list=PLMi6KgK4_mk1VhAU1i0cIxAs4wI8PqRyQ&index=12
 
 import panel as pn
 from param import output
@@ -69,7 +70,7 @@ pn.extension()
 #     favorite_color.button_type = color_mapping[selected_color]
 #     favorite_color_output.object = f"You selected: {selected_color}!"
 
-# #MultSelect widget
+# #MultiSelect widget
 # favorite_fruits = pn.widgets.MultiSelect(
 #     name="Select your favorite fruits",
 #     options=["Apple", "Banana", "Cherry", "Strawberry", "Pineapple"],
@@ -129,7 +130,7 @@ pn.extension()
     
 # # button.on_click(on_button_click)
 
-# #Text Imput widget
+# #Text Input widget
 # name_input = pn.widgets.TextInput(
 #     name="Whats your name?",
 #     placeholder="Type your name here..."
@@ -258,7 +259,7 @@ text_editor = pn.widgets.TextAreaInput(
 )
 
 #Download button widget
-download_button = pn.widgets.FileDownload(
+download_button = pn.widgets.Button(
     name="Download Text",
     button_type="primary"
 )
